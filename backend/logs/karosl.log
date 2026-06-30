@@ -1368,3 +1368,35 @@ WARNING 2026-06-29 15:57:08,566 log Unauthorized: /api/properties/explorer/
 WARNING 2026-06-29 15:57:08,567 log "GET /api/properties/explorer/ HTTP/1.1" 401 76
 WARNING 2026-06-29 15:57:08,574 log Unauthorized: /api/properties/explorer/
 WARNING 2026-06-29 15:57:08,574 log "GET /api/properties/explorer/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:40:45,155 log Not Found: /api/
+WARNING 2026-06-30 17:40:45,156 log "GET /api/ HTTP/1.1" 404 5296
+WARNING 2026-06-30 17:40:50,027 log Method Not Allowed: /api/auth/login/
+WARNING 2026-06-30 17:40:50,028 log "GET /api/auth/login/ HTTP/1.1" 405 58
+WARNING 2026-06-30 17:43:39,548 log Unauthorized: /api/occupancy/summary/
+WARNING 2026-06-30 17:43:39,550 log Unauthorized: /api/payments/
+WARNING 2026-06-30 17:43:39,552 log "GET /api/occupancy/summary/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:39,557 log Unauthorized: /api/payments/overdue/
+WARNING 2026-06-30 17:43:39,563 log "GET /api/payments/overdue/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:39,561 log "GET /api/payments/?page_size=5 HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:39,561 log Unauthorized: /api/audit/
+WARNING 2026-06-30 17:43:39,565 log "GET /api/audit/?page_size=5 HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:39,584 log Unauthorized: /api/occupancy/summary/
+WARNING 2026-06-30 17:43:39,596 log Unauthorized: /api/payments/overdue/
+WARNING 2026-06-30 17:43:39,599 log Unauthorized: /api/payments/
+WARNING 2026-06-30 17:43:39,605 log Unauthorized: /api/audit/
+WARNING 2026-06-30 17:43:39,606 log "GET /api/occupancy/summary/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:39,607 log "GET /api/payments/overdue/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:39,607 log "GET /api/audit/?page_size=5 HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:39,607 log "GET /api/payments/?page_size=5 HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:57,149 log Unauthorized: /api/properties/explorer/
+WARNING 2026-06-30 17:43:57,150 log "GET /api/properties/explorer/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:57,158 log Unauthorized: /api/properties/explorer/
+WARNING 2026-06-30 17:43:57,159 log "GET /api/properties/explorer/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:58,929 log Unauthorized: /api/properties/explorer/
+WARNING 2026-06-30 17:43:58,934 log Unauthorized: /api/properties/explorer/
+WARNING 2026-06-30 17:43:58,935 log "GET /api/properties/explorer/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:43:58,936 log "GET /api/properties/explorer/ HTTP/1.1" 401 76
+WARNING 2026-06-30 17:44:00,332 log Unauthorized: /api/occupants/
+WARNING 2026-06-30 17:44:00,333 log "GET /api/occupants/?page=1 HTTP/1.1" 401 76
+WARNING 2026-06-30 17:44:00,340 log Unauthorized: /api/occupants/
+WARNING 2026-06-30 17:44:00,341 log "GET /api/occupants/?page=1 HTTP/1.1" 401 76
