@@ -2237,3 +2237,397 @@ WARNING 2026-07-01 19:03:34,909 log "GET /api/properties/explorer/ HTTP/1.1" 401
 WARNING 2026-07-01 19:03:34,911 log "GET /api/properties/explorer/ HTTP/1.1" 401 76
 WARNING 2026-07-01 19:04:28,109 log Unauthorized: /api/properties/explorer/
 WARNING 2026-07-01 19:04:28,110 log "GET /api/properties/explorer/ HTTP/1.1" 401 76
+WARNING 2026-07-01 19:56:11,710 log Method Not Allowed: /api/auth/login/
+WARNING 2026-07-01 19:56:11,711 log "GET /api/auth/login/ HTTP/1.1" 405 58
+WARNING 2026-07-02 10:12:43,533 log Unauthorized: /api/properties/explorer/
+WARNING 2026-07-02 10:17:10,654 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 10:17:12,730 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 10:17:13,868 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 10:17:21,385 log Unauthorized: /api/auth/logout/
+WARNING 2026-07-02 10:17:23,745 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 10:17:39,444 log Not Found: /api/admin/properties/99999/archive/
+WARNING 2026-07-02 10:17:41,783 log Conflict: /api/admin/properties/1/archive/
+WARNING 2026-07-02 10:17:44,449 log Conflict: /api/admin/sections/1/archive/
+WARNING 2026-07-02 10:17:47,005 log Not Found: /api/admin/units/99999/archive/
+WARNING 2026-07-02 10:17:49,430 log Bad Request: /api/admin/pricing-rules/
+WARNING 2026-07-02 10:17:51,789 log Bad Request: /api/admin/properties/
+WARNING 2026-07-02 10:17:54,119 log Bad Request: /api/admin/sections/
+WARNING 2026-07-02 10:17:56,427 log Bad Request: /api/admin/units/
+WARNING 2026-07-02 10:18:20,757 log Forbidden: /api/admin/properties/
+WARNING 2026-07-02 10:18:21,938 log Unauthorized: /api/admin/properties/
+WARNING 2026-07-02 10:18:36,069 log Unauthorized: /api/admin/users/
+WARNING 2026-07-02 10:18:50,320 log Unauthorized: /api/audit/
+WARNING 2026-07-02 10:18:52,604 log Forbidden: /api/audit/
+WARNING 2026-07-02 10:19:16,337 log Unauthorized: /api/backups/
+WARNING 2026-07-02 10:19:18,714 log Forbidden: /api/backups/
+WARNING 2026-07-02 10:19:23,540 log Bad Request: /api/backups/1/restore/
+WARNING 2026-07-02 10:19:44,601 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 10:19:47,342 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 10:19:56,904 log Unauthorized: /api/backups/export/
+WARNING 2026-07-02 10:20:00,444 log Forbidden: /api/backups/export/
+WARNING 2026-07-02 10:20:01,914 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 10:20:03,232 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 10:20:04,390 log Bad Request: /api/occupants/
+WARNING 2026-07-02 10:20:12,686 log Unauthorized: /api/dashboard/
+WARNING 2026-07-02 10:20:15,795 log Conflict: /api/occupancy/
+WARNING 2026-07-02 10:20:17,097 log Conflict: /api/occupancy/
+WARNING 2026-07-02 10:20:18,324 log Conflict: /api/occupancy/
+WARNING 2026-07-02 10:20:19,489 log Conflict: /api/occupancy/
+WARNING 2026-07-02 10:20:20,639 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 10:20:21,706 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 10:20:26,186 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 10:20:27,410 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 10:20:28,665 log Not Found: /api/occupancy/99999/checkout/
+WARNING 2026-07-02 10:20:33,309 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 10:20:39,483 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 10:20:40,921 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 10:20:45,039 log Unauthorized: /api/occupancy/summary/
+WARNING 2026-07-02 10:20:47,801 log Unauthorized: /api/occupancy/
+WARNING 2026-07-02 10:20:49,306 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 10:20:52,281 log Bad Request: /api/occupants/1/archive/
+WARNING 2026-07-02 10:20:57,465 log Bad Request: /api/occupants/
+WARNING 2026-07-02 10:20:59,931 log Bad Request: /api/occupants/
+WARNING 2026-07-02 10:21:01,228 log Bad Request: /api/occupants/
+WARNING 2026-07-02 10:21:04,052 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 10:21:12,669 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 10:21:28,445 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 10:21:33,407 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 10:21:35,393 log Bad Request: /api/payments/student_balance/
+WARNING 2026-07-02 10:21:35,674 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 10:21:37,888 log Not Found: /api/payments/student_balance/
+WARNING 2026-07-02 10:21:49,368 log Unauthorized: /api/auth/logout/
+WARNING 2026-07-02 10:21:54,739 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 10:22:12,428 log Unauthorized: /api/payments/overdue/
+WARNING 2026-07-02 10:22:17,651 log Conflict: /api/payments/
+WARNING 2026-07-02 10:22:20,469 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:22:26,359 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:22:29,344 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:22:31,108 log Not Found: /api/admin/properties/99999/archive/
+WARNING 2026-07-02 10:22:31,659 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:22:34,200 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:22:36,050 log Conflict: /api/admin/properties/1/archive/
+WARNING 2026-07-02 10:22:41,025 log Conflict: /api/admin/sections/1/archive/
+WARNING 2026-07-02 10:22:41,757 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:22:47,608 log Not Found: /api/admin/units/99999/archive/
+WARNING 2026-07-02 10:22:51,042 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:22:53,157 log Bad Request: /api/admin/pricing-rules/
+WARNING 2026-07-02 10:22:53,741 log Not Found: /api/payments/99999/
+WARNING 2026-07-02 10:22:58,439 log Bad Request: /api/admin/properties/
+WARNING 2026-07-02 10:22:59,497 log Unauthorized: /api/payments/
+WARNING 2026-07-02 10:23:04,677 log Bad Request: /api/admin/sections/
+WARNING 2026-07-02 10:23:10,213 log Bad Request: /api/admin/units/
+WARNING 2026-07-02 10:23:12,569 log Unauthorized: /api/payments/receipts/
+WARNING 2026-07-02 10:23:28,988 log Not Found: /api/payments/receipts/99999/pdf/
+WARNING 2026-07-02 10:23:31,848 log Not Found: /api/payments/receipts/99999/
+WARNING 2026-07-02 10:24:09,547 log Forbidden: /api/admin/properties/
+WARNING 2026-07-02 10:24:12,776 log Unauthorized: /api/admin/properties/
+WARNING 2026-07-02 10:24:21,386 log Unauthorized: /api/properties/explorer/
+WARNING 2026-07-02 10:24:35,291 log Unauthorized: /api/admin/users/
+WARNING 2026-07-02 10:24:52,128 log Unauthorized: /api/audit/
+WARNING 2026-07-02 10:24:54,393 log Forbidden: /api/audit/
+WARNING 2026-07-02 10:25:18,040 log Unauthorized: /api/backups/
+WARNING 2026-07-02 10:25:20,346 log Forbidden: /api/backups/
+WARNING 2026-07-02 10:25:25,144 log Bad Request: /api/backups/1/restore/
+WARNING 2026-07-02 10:25:42,598 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 10:25:44,587 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 10:25:50,792 log Unauthorized: /api/backups/export/
+WARNING 2026-07-02 10:25:52,780 log Forbidden: /api/backups/export/
+WARNING 2026-07-02 10:25:53,805 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 10:25:54,806 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 10:25:55,804 log Bad Request: /api/occupants/
+WARNING 2026-07-02 10:26:01,878 log Unauthorized: /api/dashboard/
+WARNING 2026-07-02 10:26:03,964 log Conflict: /api/occupancy/
+WARNING 2026-07-02 10:26:04,973 log Conflict: /api/occupancy/
+WARNING 2026-07-02 10:26:05,993 log Conflict: /api/occupancy/
+WARNING 2026-07-02 10:26:07,067 log Conflict: /api/occupancy/
+WARNING 2026-07-02 10:26:08,114 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 10:26:09,124 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 10:26:12,125 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 10:26:13,139 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 10:26:14,148 log Not Found: /api/occupancy/99999/checkout/
+WARNING 2026-07-02 10:26:17,572 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 10:26:22,214 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 10:26:23,217 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 10:26:26,499 log Unauthorized: /api/occupancy/summary/
+WARNING 2026-07-02 10:26:28,702 log Unauthorized: /api/occupancy/
+WARNING 2026-07-02 10:26:29,825 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 10:26:31,920 log Bad Request: /api/occupants/1/archive/
+WARNING 2026-07-02 10:26:35,938 log Bad Request: /api/occupants/
+WARNING 2026-07-02 10:26:37,955 log Bad Request: /api/occupants/
+WARNING 2026-07-02 10:26:38,959 log Bad Request: /api/occupants/
+WARNING 2026-07-02 10:26:40,950 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 10:26:47,097 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 10:26:59,946 log Bad Request: /api/payments/student_balance/
+WARNING 2026-07-02 10:27:01,000 log Not Found: /api/payments/student_balance/
+WARNING 2026-07-02 10:27:15,070 log Unauthorized: /api/payments/overdue/
+WARNING 2026-07-02 10:27:17,255 log Conflict: /api/payments/
+WARNING 2026-07-02 10:27:18,369 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:27:20,534 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:27:21,594 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:27:22,702 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:27:23,920 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:27:27,455 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:27:30,820 log Bad Request: /api/payments/
+WARNING 2026-07-02 10:27:31,890 log Not Found: /api/payments/99999/
+WARNING 2026-07-02 10:27:33,927 log Unauthorized: /api/payments/
+WARNING 2026-07-02 10:27:38,313 log Unauthorized: /api/payments/receipts/
+WARNING 2026-07-02 10:27:43,526 log Not Found: /api/payments/receipts/99999/pdf/
+WARNING 2026-07-02 10:27:44,564 log Not Found: /api/payments/receipts/99999/
+WARNING 2026-07-02 10:28:03,261 log Unauthorized: /api/properties/explorer/
+WARNING 2026-07-02 10:36:14,115 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 10:36:14,120 log "GET /api/auth/me/ HTTP/1.1" 401 76
+WARNING 2026-07-02 11:13:43,938 log Bad Request: /api/payments/student_balance/
+WARNING 2026-07-02 11:13:45,327 log Not Found: /api/payments/student_balance/
+WARNING 2026-07-02 11:14:05,503 log Unauthorized: /api/payments/overdue/
+WARNING 2026-07-02 11:14:09,798 log Conflict: /api/payments/
+WARNING 2026-07-02 11:14:11,928 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:14:16,823 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:14:19,481 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:14:22,526 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:14:25,707 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:14:33,994 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:14:43,098 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:14:46,296 log Not Found: /api/payments/99999/
+WARNING 2026-07-02 11:14:53,114 log Unauthorized: /api/payments/
+WARNING 2026-07-02 11:15:07,076 log Unauthorized: /api/payments/receipts/
+WARNING 2026-07-02 11:15:25,070 log Not Found: /api/payments/receipts/99999/pdf/
+WARNING 2026-07-02 11:15:28,852 log Not Found: /api/payments/receipts/99999/
+WARNING 2026-07-02 11:17:03,040 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 11:17:05,728 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 11:17:07,107 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 11:17:16,327 log Unauthorized: /api/auth/logout/
+WARNING 2026-07-02 11:17:20,905 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 11:17:53,998 log Not Found: /api/admin/properties/99999/archive/
+WARNING 2026-07-02 11:17:57,710 log Conflict: /api/admin/properties/1/archive/
+WARNING 2026-07-02 11:18:01,825 log Conflict: /api/admin/sections/1/archive/
+WARNING 2026-07-02 11:18:05,893 log Not Found: /api/admin/units/99999/archive/
+WARNING 2026-07-02 11:18:10,131 log Bad Request: /api/admin/pricing-rules/
+WARNING 2026-07-02 11:18:14,303 log Bad Request: /api/admin/properties/
+WARNING 2026-07-02 11:18:18,429 log Bad Request: /api/admin/sections/
+WARNING 2026-07-02 11:18:22,792 log Bad Request: /api/admin/units/
+WARNING 2026-07-02 11:19:09,631 log Forbidden: /api/admin/properties/
+WARNING 2026-07-02 11:19:11,729 log Unauthorized: /api/admin/properties/
+WARNING 2026-07-02 11:19:35,048 log Unauthorized: /api/admin/users/
+WARNING 2026-07-02 11:19:50,020 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 11:19:50,021 log "GET /api/auth/me/ HTTP/1.1" 401 76
+WARNING 2026-07-02 11:20:00,201 log Unauthorized: /api/audit/
+WARNING 2026-07-02 11:20:04,982 log Forbidden: /api/audit/
+WARNING 2026-07-02 11:20:42,901 log Unauthorized: /api/backups/
+WARNING 2026-07-02 11:20:45,989 log Forbidden: /api/backups/
+WARNING 2026-07-02 11:20:52,881 log Bad Request: /api/backups/1/restore/
+WARNING 2026-07-02 11:21:24,503 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 11:21:28,390 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 11:21:45,627 log Unauthorized: /api/backups/export/
+WARNING 2026-07-02 11:21:49,472 log Forbidden: /api/backups/export/
+WARNING 2026-07-02 11:21:51,536 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 11:21:53,095 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 11:21:54,792 log Bad Request: /api/occupants/
+WARNING 2026-07-02 11:22:06,470 log Unauthorized: /api/dashboard/
+WARNING 2026-07-02 11:22:10,093 log Conflict: /api/occupancy/
+WARNING 2026-07-02 11:22:11,742 log Conflict: /api/occupancy/
+WARNING 2026-07-02 11:22:13,778 log Conflict: /api/occupancy/
+WARNING 2026-07-02 11:22:16,116 log Conflict: /api/occupancy/
+WARNING 2026-07-02 11:22:18,187 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 11:22:20,720 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 11:22:27,327 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 11:22:29,115 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 11:22:30,904 log Not Found: /api/occupancy/99999/checkout/
+WARNING 2026-07-02 11:22:36,674 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 11:22:43,720 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 11:22:45,432 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 11:22:51,778 log Unauthorized: /api/occupancy/summary/
+WARNING 2026-07-02 11:22:55,580 log Unauthorized: /api/occupancy/
+WARNING 2026-07-02 11:22:57,472 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 11:23:01,139 log Bad Request: /api/occupants/1/archive/
+WARNING 2026-07-02 11:23:09,312 log Bad Request: /api/occupants/
+WARNING 2026-07-02 11:23:12,678 log Bad Request: /api/occupants/
+WARNING 2026-07-02 11:23:15,322 log Bad Request: /api/occupants/
+WARNING 2026-07-02 11:23:20,547 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 11:23:35,518 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 11:23:55,138 log Bad Request: /api/payments/student_balance/
+WARNING 2026-07-02 11:23:56,553 log Not Found: /api/payments/student_balance/
+WARNING 2026-07-02 11:24:17,556 log Unauthorized: /api/payments/overdue/
+WARNING 2026-07-02 11:24:20,842 log Conflict: /api/payments/
+WARNING 2026-07-02 11:24:22,678 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:24:26,412 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:24:28,232 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:24:29,806 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:24:31,421 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:24:36,176 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:24:42,900 log Bad Request: /api/payments/
+WARNING 2026-07-02 11:24:45,349 log Not Found: /api/payments/99999/
+WARNING 2026-07-02 11:24:49,105 log Unauthorized: /api/payments/
+WARNING 2026-07-02 11:24:55,174 log Unauthorized: /api/payments/receipts/
+WARNING 2026-07-02 11:25:03,492 log Not Found: /api/payments/receipts/99999/pdf/
+WARNING 2026-07-02 11:25:05,033 log Not Found: /api/payments/receipts/99999/
+WARNING 2026-07-02 11:25:36,320 log Unauthorized: /api/properties/explorer/
+WARNING 2026-07-02 11:38:03,406 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 11:38:03,407 log "GET /api/auth/me/ HTTP/1.1" 401 76
+WARNING 2026-07-02 11:41:09,497 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 11:41:09,498 log "POST /api/auth/login/ HTTP/1.1" 400 72
+WARNING 2026-07-02 11:41:15,179 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 11:41:15,179 log "POST /api/auth/login/ HTTP/1.1" 400 72
+WARNING 2026-07-02 12:01:04,598 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:01:14,594 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:01:18,459 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:01:41,259 log Unauthorized: /api/auth/logout/
+WARNING 2026-07-02 12:01:48,301 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 12:02:05,950 log Not Found: /api/admin/properties/99999/archive/
+WARNING 2026-07-02 12:02:08,474 log Conflict: /api/admin/properties/1/archive/
+WARNING 2026-07-02 12:02:10,849 log Conflict: /api/admin/sections/1/archive/
+WARNING 2026-07-02 12:02:13,107 log Not Found: /api/admin/units/99999/archive/
+WARNING 2026-07-02 12:02:15,352 log Bad Request: /api/admin/pricing-rules/
+WARNING 2026-07-02 12:02:17,736 log Bad Request: /api/admin/properties/
+WARNING 2026-07-02 12:02:20,073 log Bad Request: /api/admin/sections/
+WARNING 2026-07-02 12:02:22,626 log Bad Request: /api/admin/units/
+WARNING 2026-07-02 12:02:46,672 log Forbidden: /api/admin/properties/
+WARNING 2026-07-02 12:02:47,779 log Unauthorized: /api/admin/properties/
+WARNING 2026-07-02 12:03:01,057 log Unauthorized: /api/admin/users/
+WARNING 2026-07-02 12:03:18,823 log Unauthorized: /api/audit/
+WARNING 2026-07-02 12:03:21,569 log Forbidden: /api/audit/
+WARNING 2026-07-02 12:03:50,596 log Unauthorized: /api/backups/
+WARNING 2026-07-02 12:03:54,501 log Forbidden: /api/backups/
+WARNING 2026-07-02 12:04:02,984 log Bad Request: /api/backups/1/restore/
+WARNING 2026-07-02 12:04:32,157 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 12:04:34,989 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 12:04:44,346 log Unauthorized: /api/backups/export/
+WARNING 2026-07-02 12:04:47,404 log Forbidden: /api/backups/export/
+WARNING 2026-07-02 12:04:48,792 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 12:04:50,086 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 12:04:51,354 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:04:59,394 log Unauthorized: /api/dashboard/
+WARNING 2026-07-02 12:05:01,985 log Conflict: /api/occupancy/
+WARNING 2026-07-02 12:05:03,276 log Conflict: /api/occupancy/
+WARNING 2026-07-02 12:05:04,538 log Conflict: /api/occupancy/
+WARNING 2026-07-02 12:05:05,745 log Conflict: /api/occupancy/
+WARNING 2026-07-02 12:05:06,995 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 12:05:08,292 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 12:05:12,261 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 12:05:13,532 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 12:05:14,820 log Not Found: /api/occupancy/99999/checkout/
+WARNING 2026-07-02 12:05:18,741 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 12:05:23,998 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 12:05:25,450 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 12:05:30,157 log Unauthorized: /api/occupancy/summary/
+WARNING 2026-07-02 12:05:33,014 log Unauthorized: /api/occupancy/
+WARNING 2026-07-02 12:05:34,671 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 12:05:37,550 log Bad Request: /api/occupants/1/archive/
+WARNING 2026-07-02 12:05:44,330 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:05:47,070 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:05:48,394 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:05:51,067 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 12:05:59,585 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 12:06:15,939 log Bad Request: /api/payments/student_balance/
+WARNING 2026-07-02 12:06:17,198 log Not Found: /api/payments/student_balance/
+WARNING 2026-07-02 12:06:35,552 log Unauthorized: /api/payments/overdue/
+WARNING 2026-07-02 12:06:38,343 log Conflict: /api/payments/
+WARNING 2026-07-02 12:06:39,786 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:06:42,336 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:06:43,655 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:06:44,984 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:06:46,339 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:06:50,379 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:06:54,364 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:06:55,727 log Not Found: /api/payments/99999/
+WARNING 2026-07-02 12:06:58,548 log Unauthorized: /api/payments/
+WARNING 2026-07-02 12:07:04,271 log Unauthorized: /api/payments/receipts/
+WARNING 2026-07-02 12:07:11,122 log Not Found: /api/payments/receipts/99999/pdf/
+WARNING 2026-07-02 12:07:12,233 log Not Found: /api/payments/receipts/99999/
+WARNING 2026-07-02 12:07:31,944 log Unauthorized: /api/properties/explorer/
+WARNING 2026-07-02 12:09:24,393 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:09:24,394 log "POST /api/auth/login/ HTTP/1.1" 400 72
+WARNING 2026-07-02 12:11:00,854 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:11:00,855 log "POST /api/auth/login/ HTTP/1.1" 400 72
+WARNING 2026-07-02 12:12:30,887 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:12:30,888 log "POST /api/auth/login/ HTTP/1.1" 400 72
+WARNING 2026-07-02 12:22:21,524 log Bad Request: /api/occupants/1/archive/
+WARNING 2026-07-02 12:22:28,207 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:22:31,088 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:22:32,643 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:22:36,213 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 12:22:46,083 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 12:23:04,777 log Bad Request: /api/payments/student_balance/
+WARNING 2026-07-02 12:23:06,283 log Not Found: /api/payments/student_balance/
+WARNING 2026-07-02 12:23:31,888 log Unauthorized: /api/payments/overdue/
+WARNING 2026-07-02 12:23:36,335 log Conflict: /api/payments/
+WARNING 2026-07-02 12:23:38,485 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:23:43,882 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:23:45,943 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:23:47,736 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:23:49,788 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:23:55,131 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:24:00,294 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:24:02,318 log Not Found: /api/payments/99999/
+WARNING 2026-07-02 12:24:06,199 log Unauthorized: /api/payments/
+WARNING 2026-07-02 12:24:15,072 log Unauthorized: /api/payments/receipts/
+WARNING 2026-07-02 12:24:24,590 log Not Found: /api/payments/receipts/99999/pdf/
+WARNING 2026-07-02 12:24:26,085 log Not Found: /api/payments/receipts/99999/
+WARNING 2026-07-02 12:41:49,377 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:41:51,984 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:41:53,256 log Bad Request: /api/auth/login/
+WARNING 2026-07-02 12:42:05,948 log Unauthorized: /api/auth/logout/
+WARNING 2026-07-02 12:42:11,518 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 12:42:52,012 log Not Found: /api/admin/properties/99999/archive/
+WARNING 2026-07-02 12:42:55,792 log Conflict: /api/admin/properties/1/archive/
+WARNING 2026-07-02 12:42:59,542 log Conflict: /api/admin/sections/1/archive/
+WARNING 2026-07-02 12:43:02,944 log Not Found: /api/admin/units/99999/archive/
+WARNING 2026-07-02 12:43:06,090 log Bad Request: /api/admin/pricing-rules/
+WARNING 2026-07-02 12:43:09,306 log Bad Request: /api/admin/properties/
+WARNING 2026-07-02 12:43:12,548 log Bad Request: /api/admin/sections/
+WARNING 2026-07-02 12:43:15,610 log Bad Request: /api/admin/units/
+WARNING 2026-07-02 12:43:58,347 log Forbidden: /api/admin/properties/
+WARNING 2026-07-02 12:43:59,777 log Unauthorized: /api/admin/properties/
+WARNING 2026-07-02 12:44:17,113 log Unauthorized: /api/admin/users/
+WARNING 2026-07-02 12:44:33,054 log Unauthorized: /api/audit/
+WARNING 2026-07-02 12:44:35,508 log Forbidden: /api/audit/
+WARNING 2026-07-02 12:45:02,611 log Unauthorized: /api/backups/
+WARNING 2026-07-02 12:45:05,123 log Forbidden: /api/backups/
+WARNING 2026-07-02 12:45:09,863 log Bad Request: /api/backups/1/restore/
+WARNING 2026-07-02 12:45:31,578 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 12:45:33,804 log Bad Request: /api/backups/export/
+WARNING 2026-07-02 12:45:41,879 log Unauthorized: /api/backups/export/
+WARNING 2026-07-02 12:45:45,420 log Forbidden: /api/backups/export/
+WARNING 2026-07-02 12:45:46,559 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 12:45:47,701 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 12:45:48,985 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:45:57,645 log Unauthorized: /api/dashboard/
+WARNING 2026-07-02 12:45:59,985 log Conflict: /api/occupancy/
+WARNING 2026-07-02 12:46:01,036 log Conflict: /api/occupancy/
+WARNING 2026-07-02 12:46:02,162 log Conflict: /api/occupancy/
+WARNING 2026-07-02 12:46:03,290 log Conflict: /api/occupancy/
+WARNING 2026-07-02 12:46:04,395 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 12:46:05,456 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 12:46:08,851 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 12:46:09,974 log Bad Request: /api/occupancy/
+WARNING 2026-07-02 12:46:11,093 log Not Found: /api/occupancy/99999/checkout/
+WARNING 2026-07-02 12:46:14,429 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 12:46:18,866 log Conflict: /api/occupancy/1/checkout/
+WARNING 2026-07-02 12:46:19,942 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 12:46:23,189 log Unauthorized: /api/occupancy/summary/
+WARNING 2026-07-02 12:46:25,393 log Unauthorized: /api/occupancy/
+WARNING 2026-07-02 12:46:26,420 log Not Found: /api/occupancy/99999/
+WARNING 2026-07-02 12:46:28,556 log Bad Request: /api/occupants/1/archive/
+WARNING 2026-07-02 12:46:33,093 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:46:35,252 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:46:36,292 log Bad Request: /api/occupants/
+WARNING 2026-07-02 12:46:38,398 log Unauthorized: /api/occupants/
+WARNING 2026-07-02 12:46:46,005 log Not Found: /api/occupants/99999/
+WARNING 2026-07-02 12:47:00,271 log Bad Request: /api/payments/student_balance/
+WARNING 2026-07-02 12:47:01,375 log Not Found: /api/payments/student_balance/
+WARNING 2026-07-02 12:47:15,866 log Unauthorized: /api/payments/overdue/
+WARNING 2026-07-02 12:47:18,047 log Conflict: /api/payments/
+WARNING 2026-07-02 12:47:19,210 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:47:22,316 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:47:23,673 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:47:25,031 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:47:26,312 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:47:30,545 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:47:34,313 log Bad Request: /api/payments/
+WARNING 2026-07-02 12:47:35,781 log Not Found: /api/payments/99999/
+WARNING 2026-07-02 12:47:38,334 log Unauthorized: /api/payments/
+WARNING 2026-07-02 12:47:44,110 log Unauthorized: /api/payments/receipts/
+WARNING 2026-07-02 12:47:50,794 log Not Found: /api/payments/receipts/99999/pdf/
+WARNING 2026-07-02 12:47:52,320 log Not Found: /api/payments/receipts/99999/
+WARNING 2026-07-02 12:48:15,150 log Unauthorized: /api/properties/explorer/
+WARNING 2026-07-02 12:49:40,410 log Unauthorized: /api/auth/me/
+WARNING 2026-07-02 12:49:40,411 log "GET /api/auth/me/ HTTP/1.1" 401 76
