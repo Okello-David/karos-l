@@ -1,5 +1,30 @@
 # Project State
 
+## Live Data Reset for Go-Live (2026-08-25)
+
+Executed the live data reset flagged as pending after the v1.0.0 launch review. Full record:
+`docs/LIVE_DATA_RESET.md`; the approved proposal (with a live-verification addendum) is
+`docs/LIVE_DATA_RESET_PLAN.md`.
+
+- **A read-only proposal was reviewed and approved first**, then re-verified live via a new tool
+  (`backend/apps/core/management/commands/reset_live_data.py`, classify-then-delete, `--dry-run`/`--confirm`,
+  6 tests) before anything was deleted. The live re-check found two things the desk-audit-based proposal
+  had gotten wrong or missed — a naming-collision error in the earlier `LIVE_DATA_AUDIT.md`, and two
+  test-pattern verification chains created after that audit's evidence cutoff — both investigated via the
+  audit log and resolved as an explicit, human-reviewed exception before the general reset ran.
+- **Fresh S3 backups taken before and after** (`database/karosl_db_2026-08-25_200844.sql.gz` pre-reset,
+  `database/karosl_db_2026-08-25_201307.sql.gz` post-reset), both independently verified — non-zero size,
+  AES256-encrypted, downloadable and gzip-integrity-checked — beyond the backup script's own checks.
+- **Removed**: 17 receipts, 17 payments, 18 occupancies, 20 students, 13 units, 5 sections, 5 properties —
+  the entire demo dataset (`Kikoni Heights`/`Wandegeya Court`) plus every archived `AUDIT-TEST`/
+  `RDS-MIGRATION-TEST`-pattern record. **Retained**: `karosadmin` (the only user account), the entire audit
+  log (60 rows, untouched), and all AWS infrastructure. PK sequences were not reset.
+- **Verified post-reset**: health endpoint, login endpoint, all business endpoints return an empty/zero
+  state, admin surface works, a write-path proof (create + hard-delete one clearly-marked temporary
+  property) succeeded, migrations report clean, RDS available, all 7 CloudWatch alarms OK.
+- **The database now holds zero test/demo/dummy records.** Ready for the client's first real property and
+  occupant.
+
 ## Version 1.0 Launch and Operational Handover sprint (2026-08-24)
 
 Fourth and final same-day sprint — packaged the day's work (permission-gap fix, RBAC hardening,

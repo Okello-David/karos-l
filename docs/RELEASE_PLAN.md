@@ -1,5 +1,27 @@
 # Release Plan
 
+## Live Data Reset for Go-Live — 2026-08-25
+
+**The live database is now clean and ready for real business records.** Full record:
+`docs/LIVE_DATA_RESET.md`; approved proposal (with a live-verification addendum documenting what changed
+between the desk audit and execution): `docs/LIVE_DATA_RESET_PLAN.md`.
+
+A read-only proposal was written and approved first, per this project's own safety practice. Re-verifying
+it live immediately before deleting anything (rather than trusting the prior desk audit) turned out to
+matter: it caught a naming-collision error in `docs/LIVE_DATA_AUDIT.md` and two test-pattern verification
+chains created after that audit's evidence cutoff, both resolved via audit-log investigation as an
+explicit, reviewed exception before the general reset ran. Fresh backups were taken and independently
+verified both before and after execution. Removed: the entire `seed_demo_data` demo dataset and every
+archived test record (17 receipts, 17 payments, 18 occupancies, 20 students, 13 units, 5 sections, 5
+properties). Retained: the `karosadmin` account, the full 60-row audit log, and all AWS infrastructure.
+Post-reset application verification (health, login, all business endpoints, a write-path proof, migrations,
+RDS, CloudWatch) all passed.
+
+### Recommendation for the next phase
+Now genuinely ready for real onboarding — this was the last known gap before that. Next work should be
+the client's first real property/occupant, followed by product-driven work per her review feedback, per
+standing project context.
+
 ## Version 1.0 Launch and Operational Handover sprint — 2026-08-24
 
 **KarosL v1.0.0 released.** Fourth same-day sprint, packaging the day's authorization/operational work

@@ -2,7 +2,18 @@
 
 ## [Unreleased]
 
-Nothing yet — see `docs/RELEASE_PLAN.md`'s "Recommendation for the next phase" for what's likely next.
+### Removed — Live Data Reset for Go-Live (2026-08-25)
+- **Wiped all test/demo business data from the live RDS database**, following a read-only proposal
+  (`docs/LIVE_DATA_RESET_PLAN.md`) reviewed and approved before execution, then re-verified live
+  immediately before the delete via a new `reset_live_data` management command (classify-then-delete,
+  never guesses on ambiguous rows, 6 tests). Removed: 17 receipts, 17 payments, 18 occupancies, 20
+  students, 13 units, 5 sections, 5 properties — the `seed_demo_data` demo dataset plus every archived
+  `AUDIT-TEST`/`RDS-MIGRATION-TEST`-pattern record, including two verification chains created after the
+  prior audit's cutoff and resolved as an explicit, audit-log-reviewed exception. Users and the audit log
+  (60 rows) were untouched; PK sequences were not reset. Fresh S3 backups taken and independently verified
+  both before (`database/karosl_db_2026-08-25_200844.sql.gz`) and after
+  (`database/karosl_db_2026-08-25_201307.sql.gz`, the new clean baseline). Full record:
+  `docs/LIVE_DATA_RESET.md`.
 
 ## [1.0.0] - 2026-08-24
 

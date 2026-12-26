@@ -1,10 +1,33 @@
 # Live Data Reset Plan — KarosL Go-Live
 
-**Status: PROPOSAL ONLY. RESET NOT EXECUTED — awaiting approval.**
+**Status: EXECUTED, 2026-08-25 20:08–20:13 UTC. See `docs/LIVE_DATA_RESET.md` for the full execution record.**
 
 **Date prepared:** 2026-08-25. **Method:** desk audit — no live database connection was made or attempted (this environment has no SSH/RDS access). Findings are drawn from `docs/LIVE_DATA_AUDIT.md` (2026-08-24, the most recent hard evidence of live DB contents — produced by restoring the actual latest S3 backup into a disposable database and inspecting it directly), cross-checked against the Django model/FK definitions in `backend/apps/*/models.py`, and against `docs/RELEASE_PLAN.md` / `docs/BUG_QUEUE.md` for historical test-data conventions. No commit exists in this repository after 2026-08-24 (`git log` — latest is `21e0af3`, same day as the audit), so nothing has changed the live database's contents since that audit was taken.
 
 A tested tool already exists to execute this reset once approved: `backend/apps/core/management/commands/reset_live_data.py` (classify-then-delete, `--dry-run`/`--confirm`, 6 passing tests in `backend/apps/core/tests_reset_live_data.py`). This report is the human-reviewable proposal that must be approved — and re-verified live via that tool's `--dry-run` mode — before `--confirm` is ever run.
+
+---
+
+## Addendum — Live Re-Verification (2026-08-25, before execution)
+
+A live Phase-1 dry-run (`reset_live_data`, run over a temporary SSH connection to the EC2 instance, reverted immediately after) found two material differences from the original plan above. Original content is left unchanged below for the record; this addendum is what was actually reviewed and approved for execution.
+
+**1. The `RDS-MIGRATION-TEST-DELETE-ME` (RDSTST, id 8) property has zero sections/units, not one.** The original plan (following `docs/LIVE_DATA_AUDIT.md`) described it as having its own self-contained section/unit/occupant/payment/receipt chain including a unit named "A-102." Live inspection shows RDSTST is an empty archived shell with no children at all — the "A-102" unit referenced in that description actually belongs to **Kikoni Heights** (the demo property), a naming collision the original audit conflated. §2/§9 below are corrected accordingly: only `AUD` and `ATI` have their own section/unit/occupant/payment/receipt chains; `RDSTST` is a bare `Property` row with no children.
+
+**2. Two additional test-pattern verification chains exist, created after the 2026-08-24 audit's evidence cutoff, and are now approved for deletion as TEST records:**
+
+| Student | ID | Created (UTC) | Evidence |
+|---|---|---|---|
+| `AUDIT-TEST DELETE-ME` | 25 | 2026-08-20 12:16 | Assigned to Kikoni Heights' `A-102` same day, UGX 1,000 payment recorded, checked out, archived — all by `karosadmin`, all same-session |
+| `V1-LAUNCH-TEST DELETE-ME` | 26 | 2026-08-24 15:11 | Same pattern, same day, but **after** the 13:57 UTC backup the 2026-08-24 audit was built from — which is why it didn't appear in that audit |
+
+Audit log confirms an identical create→assign→pay→checkout→archive shape for both, by `karosadmin`, matching the already-approved `AUDIT-TEST`/`RDS-MIGRATION-TEST` convention in every respect except that the assignment used a live demo unit instead of a dedicated test unit — which is exactly why `reset_live_data`'s classifier flagged both `UNKNOWN` (their occupancy resolves to `DEMO`, their name pattern resolves to `TEST` — a genuine signal disagreement, not a false positive). Reviewed by a human against the audit-log evidence and approved as TEST for this execution. This is a one-time, explicitly-reviewed exception — `reset_live_data.py`'s classifier itself is intentionally **not** being loosened to auto-accept this pattern in future runs.
+
+**Exact rows covered by this exception** (verified live immediately before execution): `Student` id 25 and 26; their `Occupancy` rows (ids 21, 22); their `Payment` rows; their `Receipt` rows. These are deleted via a separate, explicit, targeted statement — not by broadening `reset_live_data`'s general classification rules — before the tool's own `--confirm` run handles everything it already classifies cleanly (the demo dataset plus `AUD`/`ATI` and their children).
+
+**3. Unrelated, does not change scope**: in the hours before this check, `karosadmin` archived two of the original 16 demo occupants (Joseph Wamala, Lydia Achieng) as part of what appears to be routine, ongoing use of the live app. Both remain correctly classified `DEMO` either way (classification does not depend on `is_active`) and were already inside the approved deletion set.
+
+With this addendum, the live dry-run shows 0 rows that are genuinely unresolved — the classifier's remaining 8 `UNKNOWN` rows are exactly the two chains addressed above, now handled by explicit targeted deletion rather than by the general tool.
 
 ---
 
